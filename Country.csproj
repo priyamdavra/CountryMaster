@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.21" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Country.DataAccess\Country.DataAccess.csproj" />
+    <ProjectReference Include="..\Country.DI\Country.DI.csproj" />
+    <ProjectReference Include="..\Country.Domain\Country.Domain.csproj" />
+    <ProjectReference Include="..\Country.Entity\Country.Entity.csproj" />
+  </ItemGroup>
+
+</Project>
